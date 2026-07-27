@@ -1,0 +1,22 @@
+project:
+  name: "QuantumClimate AI"
+  version: "2.0.0"
+
+storage:
+  raw_dir: "datasets/raw"
+  processed_dir: "datasets/processed"
+  feature_store_dir: "datasets/feature_store"
+
+roi:
+  default_region: "india"
+  bounding_boxes:
+    india:
+      min_lat: 8.4
+      max_lat: 37.6
+      min_lon: 68.7
+      max_lon: 97.25
+
+sources:
+  historical: ["nasa_power", "era5", "hydrosense"]
+  satellite: ["nasa_lance", "sentinel"]
+  live: ["google_flood"]

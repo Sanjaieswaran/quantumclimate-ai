@@ -1,0 +1,12 @@
+training:
+  random_seed: 42
+  batch_size: 64
+  epochs: 100
+  learning_rate: 0.001
+  validation_split: 0.2
+  early_stopping_patience: 10
+
+models:
+  classical: ["RandomForest", "XGBoost", "LightGBM"]
+  deep: ["LSTM", "TemporalCNN"]
+  quantum: ["Hybrid_Quantum_VQC"]

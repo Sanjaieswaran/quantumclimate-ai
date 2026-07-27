@@ -1,0 +1,7 @@
+quantum:
+  qubits: 6
+  embedding: "angle"  # options: angle, amplitude, iqp
+  entanglement: "strong" # options: basic, strong
+  layers: 4
+  backend: "default.qubit"
+  shots: null

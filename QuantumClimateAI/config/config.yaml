@@ -1,0 +1,11 @@
+project:
+  name: "QuantumClimateAI"
+  version: "1.0.0"
+
+data:
+  raw_path: "datasets/raw/"
+  processed_path: "datasets/processed/"
+
+logging:
+  level: "INFO"
+  log_file: "logs/app.log"

@@ -1,0 +1,25 @@
+{
+  "model_name": "LogisticRegression",
+  "artifact_format": "skops",
+  "feature_count": 4,
+  "trained_at": "2026-07-23T12:09:14.459520",
+  "dataset": "Public_Climate_Data_v1",
+  "sha256_checksum": "8392181000dc3b38183adf3bafd775e5bd0e91d6791110cae4ea0b2bca2e3e4d",
+  "ed25519_signature": "065f609372a659f1f4dafbe5e26ab1d57a6e40885db6fe944de53f65ee6ac4bc04a5b63e61a7dcd4b045c6e42fc8581243299fc8ac02fd2b356f235d6f5e5b06",
+  "versions": {
+    "python": "3.10.8",
+    "torch": "2.5.1+cu121",
+    "sklearn": "1.3.0",
+    "pennylane": "0.42.1",
+    "skops": "0.14.0",
+    "safetensors": "0.4.1"
+  },
+  "quantum": null,
+  "evaluation_metrics": {
+    "accuracy": 0.9863013698630136,
+    "precision": 1.0,
+    "recall": 0.9166666666666666,
+    "f1_score": 0.9565217391304348,
+    "roc_auc": 0.9986338797814207
+  }
+}

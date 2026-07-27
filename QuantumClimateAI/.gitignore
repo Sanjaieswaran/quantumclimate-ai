@@ -1,0 +1,32 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data and Models
+datasets/raw/*
+datasets/processed/*
+!datasets/.gitkeep
+saved_models/*
+!saved_models/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# IDEs
+.vscode/
+.idea/
+
+# Secrets
+.secrets/
+*.pem
+.env
+.env.*

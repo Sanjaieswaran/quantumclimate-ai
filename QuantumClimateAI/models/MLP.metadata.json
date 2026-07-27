@@ -1,0 +1,25 @@
+{
+  "model_name": "MLP",
+  "artifact_format": "skops",
+  "feature_count": 4,
+  "trained_at": "2026-07-23T12:09:16.447430",
+  "dataset": "Public_Climate_Data_v1",
+  "sha256_checksum": "1943f4e82012d34656a2e097b6e1016826c9554d94e2a77450efa55da243f6ea",
+  "ed25519_signature": "20a007f03629586223d98505b66e5899f20c19e8010fcb8c2518afabc7892244e21deb6bfbf933c50aaad98c384cbf7885ce827b640fd78c842b1f95e6db7301",
+  "versions": {
+    "python": "3.10.8",
+    "torch": "2.5.1+cu121",
+    "sklearn": "1.3.0",
+    "pennylane": "0.42.1",
+    "skops": "0.14.0",
+    "safetensors": "0.4.1"
+  },
+  "quantum": null,
+  "evaluation_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0
+  }
+}

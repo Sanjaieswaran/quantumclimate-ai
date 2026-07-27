@@ -1,0 +1,25 @@
+{
+  "model_name": "SVM",
+  "artifact_format": "skops",
+  "feature_count": 4,
+  "trained_at": "2026-07-23T12:09:15.268027",
+  "dataset": "Public_Climate_Data_v1",
+  "sha256_checksum": "265637b7af327fa1fb1e8ac7f997aa0ccbdd44d3fd5acaf0666be80c4690b9fe",
+  "ed25519_signature": "bcde413ceae3aa442068791f70fe173b73729e878d459dea2f99334a60a168089bb27450ecd11de6d091e5435dc6bed380e9d41ff02be0cd07192cdf7b1acd06",
+  "versions": {
+    "python": "3.10.8",
+    "torch": "2.5.1+cu121",
+    "sklearn": "1.3.0",
+    "pennylane": "0.42.1",
+    "skops": "0.14.0",
+    "safetensors": "0.4.1"
+  },
+  "quantum": null,
+  "evaluation_metrics": {
+    "accuracy": 0.9863013698630136,
+    "precision": 1.0,
+    "recall": 0.9166666666666666,
+    "f1_score": 0.9565217391304348,
+    "roc_auc": 0.9986338797814207
+  }
+}
